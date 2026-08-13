@@ -82,6 +82,7 @@
   .btn-ghost:hover{background:rgba(255,255,255,.13);}
   .btn-tg{background:#29A9EB; color:#04263a; box-shadow:0 8px 30px rgba(41,169,235,.3);}
   .btn-tg:hover{box-shadow:0 12px 40px rgba(41,169,235,.45);}
+  .ico-tg{width:1.15em; height:1.15em; flex:0 0 auto; fill:currentColor; vertical-align:-.18em;}   /* vertical-align нужен только вне flex-кнопок — в футере */
   .btn-sm{padding:11px 20px; font-size:14px;}
   .btn-lg{padding:17px 34px; font-size:16.5px;}
   .btn-block{width:100%;}
@@ -315,6 +316,11 @@
     <path d="M32 4 C44 4,54 12,55 24 C56 32,61 38,60 45 C59 54,47 60,32 60 C17 60,5 54,4 45 C3 38,8 32,9 24 C10 12,20 4,32 4Z" fill="url(#puffGrad)"/>
     <text x="32" y="45.5" font-family="Unbounded, Manrope, sans-serif" font-weight="900" font-size="32" fill="#160a24" text-anchor="middle">М</text>
   </symbol>
+  <!-- Бумажный самолётик Telegram. Эмодзи ✈️ здесь не подходит:
+       это пассажирский лайнер, а не знак мессенджера. -->
+  <symbol id="tg-plane" viewBox="0 0 24 24">
+    <path d="M9.04 15.47 8.7 20.2c.48 0 .69-.21.94-.46l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.79l3.08-14.4c.27-1.27-.46-1.77-1.3-1.46L2.2 9.47c-1.24.48-1.22 1.17-.21 1.48l4.6 1.43 10.7-6.74c.5-.33.96-.15.58.18z"/>
+  </symbol>
 </svg>
 
 <div class="bg-blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -349,7 +355,7 @@
       <p class="lead">Арендуем кресла-мешки для форумов, фестивалей и корпоративов. От 1 до 500 штук, от 490 ₽ в сутки. Привозим к нужному часу, расставляем по схеме и забираем после события — доставка и монтаж уже в цене.</p>
       <div class="hero-ctas">
         <a href="#calc" class="btn btn-primary btn-lg" data-track="hero_calc">Рассчитать стоимость</a>
-        <a href="#" class="btn btn-tg btn-lg js-tg" data-track="hero_tg">✈️ Написать в Telegram</a>
+        <a href="#" class="btn btn-tg btn-lg js-tg" data-track="hero_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Написать в Telegram</a>
       </div>
       <div class="cta-note">Смету с доставкой пришлём в течение 15 минут в рабочее время</div>
       <div class="trust-row">
@@ -418,7 +424,7 @@
         <div id="brandingFlag" class="discount-flag" style="display:none; background:rgba(236,72,153,.15); color:#ff9fc7;">Брендирование посчитаем по вашему эскизу</div>
         <div class="calc-cta-row">
           <button class="btn btn-primary btn-block" onclick="openModal('Заявка из калькулятора', true)" data-track="calc_form">Получить точную смету</button>
-          <a href="#" class="btn btn-tg btn-block js-tg" data-track="calc_tg">✈️ Расчёт в Telegram</a>
+          <a href="#" class="btn btn-tg btn-block js-tg" data-track="calc_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Расчёт в Telegram</a>
         </div>
       </div>
     </div>
@@ -486,7 +492,7 @@
         <p style="font-size:14.5px;">Готовые чехлы храним у себя и ставим на ваши следующие мероприятия. Второй раз за пошив платить не нужно.</p>
         <div class="hero-ctas" style="margin-bottom:0;">
           <button class="btn btn-primary" onclick="openModal('Брендирование чехлов')" data-track="brand_form">Посчитать брендирование</button>
-          <a href="#" class="btn btn-tg js-tg" data-track="brand_tg">✈️ Прислать макет</a>
+          <a href="#" class="btn btn-tg js-tg" data-track="brand_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Прислать макет</a>
         </div>
       </div>
       <div class="vis">
@@ -536,7 +542,7 @@
       <p>Напишите количество, даты и адрес площадки. В ответ — расчёт с доставкой и варианты принтов. Звонить без спроса не будем.</p>
       <div class="final-row">
         <button class="btn btn-dark btn-lg" onclick="openModal('Финальный блок')" data-track="final_form">Оставить заявку</button>
-        <a href="#" class="btn btn-ghost btn-lg js-tg" style="background:rgba(22,10,36,.15); border-color:rgba(22,10,36,.3); color:#160a24;" data-track="final_tg">✈️ Telegram</a>
+        <a href="#" class="btn btn-ghost btn-lg js-tg" style="background:rgba(22,10,36,.15); border-color:rgba(22,10,36,.3); color:#160a24;" data-track="final_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Telegram</a>
       </div>
     </div>
   </div>
@@ -573,7 +579,7 @@
     </div>
     <div class="footer-bottom">
       <div>© 2026 МОСПУФ · <a href="#" onclick="alert('Разместите здесь политику обработки персональных данных');return false;">Политика конфиденциальности</a></div>
-      <a href="#" class="js-tg" data-track="footer_tg">✈️ Telegram</a>
+      <a href="#" class="js-tg" data-track="footer_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Telegram</a>
     </div>
   </div>
 </footer>
@@ -581,11 +587,11 @@
 <!-- ================= FLOATERS / MOBILE BAR ================= -->
 <div class="floaters">
   <a class="fl-call" href="tel:+74951234567" title="Позвонить" data-track="float_call">📞</a>
-  <a class="fl-tg js-tg" href="#" title="Telegram" data-track="float_tg">✈️</a>
+  <a class="fl-tg js-tg" href="#" title="Telegram" data-track="float_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg></a>
 </div>
 
 <div class="mobile-bar">
-  <a class="btn btn-tg js-tg" href="#" data-track="mbar_tg">✈️ Telegram</a>
+  <a class="btn btn-tg js-tg" href="#" data-track="mbar_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Telegram</a>
   <button class="btn btn-primary" onclick="openModal('Мобильная панель')" data-track="mbar_form">Рассчитать</button>
 </div>
 
@@ -618,7 +624,7 @@
       </form>
       <div class="or-line">или напишите сразу</div>
       <div class="msg-row">
-        <a href="#" class="btn btn-tg js-tg" data-track="modal_tg">✈️ Telegram</a>
+        <a href="#" class="btn btn-tg js-tg" data-track="modal_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Telegram</a>
         <a href="tel:+74951234567" class="btn btn-ghost" data-track="modal_call">📞 Позвонить</a>
       </div>
     </div>
@@ -628,7 +634,7 @@
         <h3>Заявка принята</h3>
         <p class="sub" style="margin-top:10px;">Ответим в течение 15 минут в рабочее время. Если сроки горят — напишите в Telegram, там быстрее.</p>
         <div class="msg-row">
-          <a href="#" class="btn btn-tg js-tg" data-track="success_tg">✈️ Написать в Telegram</a>
+          <a href="#" class="btn btn-tg js-tg" data-track="success_tg"><svg class="ico-tg" aria-hidden="true"><use href="#tg-plane"/></svg> Написать в Telegram</a>
           <a href="tel:+74951234567" class="btn btn-ghost" data-track="success_call">📞 Позвонить</a>
         </div>
       </div>
@@ -875,7 +881,7 @@ document.addEventListener('click', function(e){
   try{
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(messengerText()).then(function(){
-        toast('✈️ Текст заявки скопирован — вставьте его в чат');
+        toast('Текст заявки скопирован — вставьте его в чат');
       }).catch(function(){});
     }
   }catch(err){}
