@@ -130,7 +130,10 @@
   .section-sub{color:var(--muted); font-size:16.5px; max-width:65ch; line-height:1.65; margin-bottom:42px;}
 
   /* ---------- Cards grid ---------- */
-  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:18px;}
+  /* Колонки должны уметь сжиматься ниже ширины своего содержимого,
+     иначе длинное слово или кнопка выталкивают сетку за пределы экрана. */
+  .cards > *, .incl > *, .trust-row > *, .footer-grid > *{min-width:0;}
   .card{background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius); padding:28px 24px; transition:.3s;}
   .card:hover{transform:translateY(-5px); border-color:rgba(236,72,153,.45);}
   .card h4{font-size:17px; margin-bottom:9px;}
@@ -140,9 +143,10 @@
 
   /* ---------- Calculator ---------- */
   .calc-wrap{display:grid; grid-template-columns:1.15fr .85fr; gap:34px; background:linear-gradient(160deg,rgba(139,92,246,.13),rgba(236,72,153,.09)); border:1px solid var(--card-border); border-radius:30px; padding:38px;}
+  .calc-wrap > *{min-width:0;}   /* иначе колонка не сжимается ниже своего содержимого и блок вылезает за экран */
   .calc-field{margin-bottom:26px;}
-  .calc-field label{display:flex; justify-content:space-between; align-items:baseline; font-weight:700; font-size:15px; margin-bottom:12px;}
-  .calc-field label b{font-family:'Unbounded'; font-size:16px; background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+  .calc-field label{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; font-weight:700; font-size:15px; margin-bottom:12px;}
+  .calc-field label b{font-family:'Unbounded'; font-size:16px; background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; white-space:nowrap;}
   input[type=range]{-webkit-appearance:none; appearance:none; width:100%; height:7px; border-radius:100px; background:rgba(255,255,255,.14); outline:none;}
   input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:24px; height:24px; border-radius:50%; background:var(--grad-1); cursor:pointer; box-shadow:0 0 16px rgba(236,72,153,.7); border:2px solid #fff;}
   input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#ec4899;cursor:pointer;border:2px solid #fff;}
@@ -151,8 +155,9 @@
   .calc-result{background:rgba(11,7,20,.62); border:1px solid var(--card-border); border-radius:22px; padding:30px; display:flex; flex-direction:column; justify-content:center;}
   .calc-result .label{font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:1.1px; font-weight:700;}
   .calc-result .price{font-family:'Unbounded'; font-weight:900; font-size:clamp(32px,4.2vw,46px); background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; margin:10px 0 6px;}
-  .calc-result .sub{font-size:13px; color:var(--muted); line-height:1.55;}
-  .discount-flag{margin-top:14px; padding:9px 14px; border-radius:12px; background:rgba(163,230,53,.13); color:var(--lime); font-size:13.5px; font-weight:700;}
+  .calc-result .price{overflow-wrap:anywhere;}
+  .calc-result .sub{font-size:13px; color:var(--muted); line-height:1.55; overflow-wrap:anywhere;}
+  .discount-flag{margin-top:14px; padding:9px 14px; border-radius:12px; background:rgba(163,230,53,.13); color:var(--lime); font-size:13.5px; font-weight:700; overflow-wrap:anywhere;}
   .calc-cta-row{display:grid; gap:10px; margin-top:20px;}
 
   /* ---------- Included ---------- */
@@ -273,6 +278,14 @@
     .calc-wrap{padding:24px;}
     .brandbox .txt{padding:30px;}
     .incl-card{padding:26px;}
+  }
+  /* На узком экране длинная надпись на кнопке задаёт минимальную ширину всему
+     блоку и выталкивает его за пределы экрана. Здесь разрешаем перенос строки. */
+  @media(max-width:620px){
+    .btn{white-space:normal; line-height:1.3;}
+    .calc-wrap{padding:20px;}
+    .calc-result{padding:22px;}
+    .calc-cta-row .btn{padding:14px 18px;}
   }
   @media(max-width:520px){
     .hero-ctas .btn{width:100%;}
@@ -405,7 +418,7 @@
         <div id="brandingFlag" class="discount-flag" style="display:none; background:rgba(236,72,153,.15); color:#ff9fc7;">Брендирование посчитаем по вашему эскизу</div>
         <div class="calc-cta-row">
           <button class="btn btn-primary btn-block" onclick="openModal('Заявка из калькулятора', true)" data-track="calc_form">Получить точную смету</button>
-          <a href="#" class="btn btn-tg btn-block js-tg" data-track="calc_tg">✈️ Отправить расчёт в Telegram</a>
+          <a href="#" class="btn btn-tg btn-block js-tg" data-track="calc_tg">✈️ Расчёт в Telegram</a>
         </div>
       </div>
     </div>
