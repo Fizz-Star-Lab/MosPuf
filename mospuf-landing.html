@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Аренда кресел-мешков в Москве — от 490 ₽ в сутки | МОСПУФ</title>
+<meta name="description" content="Аренда кресел-мешков для мероприятий в Москве и области. От 1 до 500 штук, от 490 ₽ в сутки. Доставка, расстановка и вывоз — в цене. Смету пришлём за 15 минут.">
+<meta name="theme-color" content="#0b0714">
+<link rel="canonical" href="https://mospuf.ru/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="МОСПУФ">
+<meta property="og:title" content="Аренда кресел-мешков в Москве — МОСПУФ">
+<meta property="og:description" content="От 1 до 500 кресел, от 490 ₽ в сутки. Привозим к нужному часу, расставляем по схеме и забираем после события.">
+<meta property="og:image" content="pufs/web/puff-1-1080.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='.55' stop-color='%23ec4899'/%3E%3Cstop offset='1' stop-color='%23f7b733'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 4 C44 4,54 12,55 24 C56 32,61 38,60 45 C59 54,47 60,32 60 C17 60,5 54,4 45 C3 38,8 32,9 24 C10 12,20 4,32 4Z' fill='url(%23g)'/%3E%3Ctext x='32' y='45.5' font-family='sans-serif' font-weight='bold' font-size='32' fill='%23160a24' text-anchor='middle'%3E%D0%9C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="pufs/web/puff-1-1080.webp" imagesrcset="pufs/web/puff-1-640.webp 640w, pufs/web/puff-1-1080.webp 1080w" imagesizes="(max-width:980px) 70vw, 340px">
+<style>
+  :root{
+    --bg:#0b0714;
+    --bg2:#140b24;
+    --card:rgba(255,255,255,0.05);
+    --card-border:rgba(255,255,255,0.10);
+    --violet:#8b5cf6;
+    --pink:#ec4899;
+    --amber:#f7b733;
+    --coral:#fc5c7d;
+    --lime:#a3e635;
+    --text:#f3eefc;
+    --muted:#b8adcf;
+    --grad-1:linear-gradient(135deg, var(--violet), var(--pink) 55%, var(--amber));
+    --radius:22px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Manrope',system-ui,sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; -webkit-font-smoothing:antialiased;}
+  h1,h2,h3,h4,h5{font-family:'Unbounded',sans-serif; line-height:1.15;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  img{max-width:100%; display:block;}
+  button{font-family:inherit; cursor:pointer; border:none;}
+  input,select,textarea{font-family:inherit;}
+  .container{max-width:1220px; margin:0 auto; padding:0 24px;}
+  ::selection{background:var(--pink); color:#fff;}
+  section{padding:88px 0; position:relative; z-index:5;}
+  .grad{background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+
+  /* ---------- Ambience ---------- */
+  .bg-blobs{position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none;}
+  .blob{position:absolute; border-radius:50%; filter:blur(100px); opacity:.4;}
+  .blob.b1{width:520px;height:520px;background:var(--violet);top:-180px;left:-160px;}
+  .blob.b2{width:460px;height:460px;background:var(--pink);top:38%;right:-180px;}
+  .blob.b3{width:420px;height:420px;background:var(--amber);bottom:-180px;left:12%;opacity:.28;}
+
+  /* ---------- Header ---------- */
+  header{position:sticky; top:0; z-index:100; backdrop-filter:blur(16px); background:rgba(11,7,20,.72); border-bottom:1px solid rgba(255,255,255,.06);}
+  .header-inner{display:flex; align-items:center; justify-content:space-between; padding:15px 0; transition:padding .25s ease; gap:20px;}
+  header.shrink .header-inner{padding:9px 0;}
+  .logo{font-family:'Unbounded'; font-weight:900; font-size:20px; display:flex; align-items:center; gap:10px; letter-spacing:.5px;}
+  .logo-mark{width:38px;height:38px;display:grid;place-items:center;flex-shrink:0;filter:drop-shadow(0 4px 14px rgba(236,72,153,.45));}
+  .logo-mark svg{width:100%;height:100%;}
+  .logo-txt{display:flex; flex-direction:column; line-height:1.05;}
+  .logo-sub{font-family:'Manrope'; font-weight:600; font-size:10.5px; letter-spacing:1.4px; text-transform:uppercase; color:var(--muted); margin-top:3px; white-space:nowrap;}
+  @media(max-width:520px){.logo-sub{display:none;}}
+  nav{display:flex; gap:clamp(15px,1.7vw,26px); min-width:0;}
+  nav a{font-size:14.5px; color:var(--muted); font-weight:600; transition:color .2s; white-space:nowrap;}
+  nav a:hover{color:#fff;}
+  nav .nav-extra{display:none;}   /* в строку не влезает, но остаётся в бургер-меню */
+  .header-actions{display:flex; align-items:center; gap:14px;}
+  .phone-link{font-weight:800; font-size:15px; color:#fff; white-space:nowrap;}
+  .menu-toggle{display:none; background:none; color:#fff; font-size:24px; line-height:1;}
+
+  /* ---------- Buttons ---------- */
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 28px; border-radius:100px; font-weight:800; font-size:15px; transition:transform .2s ease, box-shadow .2s ease, background .2s; white-space:nowrap; text-align:center;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--grad-1); color:#160a24; box-shadow:0 8px 30px rgba(236,72,153,.35);}
+  .btn-primary:hover{box-shadow:0 12px 40px rgba(236,72,153,.5);}
+  .btn-ghost{background:rgba(255,255,255,.07); color:#fff; border:1px solid var(--card-border);}
+  .btn-ghost:hover{background:rgba(255,255,255,.13);}
+  .btn-tg{background:#29A9EB; color:#04263a; box-shadow:0 8px 30px rgba(41,169,235,.3);}
+  .btn-tg:hover{box-shadow:0 12px 40px rgba(41,169,235,.45);}
+  .btn-sm{padding:11px 20px; font-size:14px;}
+  .btn-lg{padding:17px 34px; font-size:16.5px;}
+  .btn-block{width:100%;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:56px 0 72px;}
+  .hero-grid{display:grid; grid-template-columns:1fr 1fr; gap:52px; align-items:center;}
+  .hero-grid > *{min-width:0;}   /* иначе длинный заголовок слева выдавливает колонку с каруселью */
+  .eyebrow{display:inline-flex; align-items:center; gap:10px; padding:8px 16px; border-radius:100px; background:rgba(255,255,255,.06); border:1px solid var(--card-border); font-size:13.5px; font-weight:600; color:var(--muted); margin-bottom:24px;}
+  .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(163,230,53,.7);animation:pulse 2s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(163,230,53,.7);}70%{box-shadow:0 0 0 12px rgba(163,230,53,0);}100%{box-shadow:0 0 0 0 rgba(163,230,53,0);}}
+  .hero h1{font-size:clamp(32px,4.4vw,54px); font-weight:900; margin-bottom:20px;}
+  .hero .lead{font-size:clamp(15.5px,1.5vw,18px); color:var(--muted); max-width:50ch; line-height:1.65; margin-bottom:28px;}
+  .hero-ctas{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
+  .cta-note{font-size:13.5px; color:var(--muted); margin-bottom:32px;}
+  .trust-row{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; max-width:520px;}
+  .trust-item{background:var(--card); border:1px solid var(--card-border); border-radius:16px; padding:16px;}
+  .trust-item .num{font-family:'Unbounded'; font-weight:700; font-size:21px; background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+  .trust-item .lbl{font-size:12.5px; color:var(--muted); margin-top:5px; line-height:1.4;}
+
+  /* ---------- Carousel ----------
+     Размеры слайда заданы тремя независимыми величинами (высота, ширина,
+     половина ширины) вместо вычислений друг из друга: так одна неподдержанная
+     функция не может обнулить остальные и схлопнуть карусель.
+     Высота слайда задана явно — она не зависит от высоты родителя,
+     поэтому раскладка одинакова в одну и в две колонки.
+     --car-half нужен, чтобы первый и последний слайд вставали по центру. */
+  .car{position:relative; --car-h:clamp(400px,58vh,600px); --car-w:clamp(225px,32.6vh,338px); --car-half:clamp(113px,16.3vh,169px);}
+  .car-viewport{overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent); mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);}
+  .car-viewport::-webkit-scrollbar{display:none;}
+  .car-track{display:flex; gap:16px; padding:26px 0; padding-inline:calc(50% - var(--car-half));}
+  .car-slide{flex:0 0 auto; width:var(--car-w,300px); height:var(--car-h,533px); aspect-ratio:9/16; border-radius:24px; overflow:hidden; position:relative; scroll-snap-align:center; border:1px solid var(--card-border); background:linear-gradient(160deg,#3a1c6e,#160a24); box-shadow:0 20px 50px rgba(0,0,0,.5);}
+  .car-slide img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease;}
+  .car-slide:hover img{transform:scale(1.04);}
+  .car-slide figcaption{position:absolute; left:0; right:0; bottom:0; padding:34px 18px 16px; font-size:13.5px; font-weight:700; line-height:1.4; background:linear-gradient(to top,rgba(11,7,20,.92),transparent); text-shadow:0 2px 10px rgba(0,0,0,.5);}
+  .car-nav{position:absolute; top:50%; transform:translateY(-50%); width:44px; height:44px; border-radius:50%; display:grid; place-items:center; background:rgba(11,7,20,.75); border:1px solid var(--card-border); color:#fff; font-size:19px; backdrop-filter:blur(8px); z-index:3; transition:.2s;}
+  .car-nav:hover{background:var(--grad-1); color:#160a24;}
+  .car-nav.prev{left:-6px;} .car-nav.next{right:-6px;}
+  .car-dots{display:flex; gap:7px; justify-content:center; margin-top:18px;}
+  .car-dots button{width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.22); transition:.25s; padding:0;}
+  .car-dots button.on{width:26px; border-radius:100px; background:var(--grad-1);}
+
+  /* ---------- Section headings ---------- */
+  .section-tag{display:inline-block; padding:6px 15px; border-radius:100px; background:rgba(236,72,153,.13); color:#ff9fc7; font-size:12.5px; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; margin-bottom:16px;}
+  .section-title{font-size:clamp(26px,3.5vw,42px); font-weight:800; margin-bottom:16px; max-width:22ch;}
+  .section-sub{color:var(--muted); font-size:16.5px; max-width:65ch; line-height:1.65; margin-bottom:42px;}
+
+  /* ---------- Cards grid ---------- */
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px;}
+  .card{background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius); padding:28px 24px; transition:.3s;}
+  .card:hover{transform:translateY(-5px); border-color:rgba(236,72,153,.45);}
+  .card h4{font-size:17px; margin-bottom:9px;}
+  .card p{color:var(--muted); font-size:14.5px; line-height:1.6;}
+  .card .meta{margin-top:14px; font-weight:800; font-size:14px; color:var(--amber);}
+  .card .n{font-family:'Unbounded'; font-weight:900; font-size:38px; background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; line-height:1; margin-bottom:12px;}
+
+  /* ---------- Calculator ---------- */
+  .calc-wrap{display:grid; grid-template-columns:1.15fr .85fr; gap:34px; background:linear-gradient(160deg,rgba(139,92,246,.13),rgba(236,72,153,.09)); border:1px solid var(--card-border); border-radius:30px; padding:38px;}
+  .calc-field{margin-bottom:26px;}
+  .calc-field label{display:flex; justify-content:space-between; align-items:baseline; font-weight:700; font-size:15px; margin-bottom:12px;}
+  .calc-field label b{font-family:'Unbounded'; font-size:16px; background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+  input[type=range]{-webkit-appearance:none; appearance:none; width:100%; height:7px; border-radius:100px; background:rgba(255,255,255,.14); outline:none;}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:24px; height:24px; border-radius:50%; background:var(--grad-1); cursor:pointer; box-shadow:0 0 16px rgba(236,72,153,.7); border:2px solid #fff;}
+  input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#ec4899;cursor:pointer;border:2px solid #fff;}
+  .calc-checkbox{display:flex; align-items:flex-start; gap:11px; font-size:14.5px; color:var(--muted); cursor:pointer; margin-bottom:14px; line-height:1.5;}
+  .calc-checkbox input{width:19px;height:19px;accent-color:var(--pink); cursor:pointer; flex-shrink:0; margin-top:1px;}
+  .calc-result{background:rgba(11,7,20,.62); border:1px solid var(--card-border); border-radius:22px; padding:30px; display:flex; flex-direction:column; justify-content:center;}
+  .calc-result .label{font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:1.1px; font-weight:700;}
+  .calc-result .price{font-family:'Unbounded'; font-weight:900; font-size:clamp(32px,4.2vw,46px); background:var(--grad-1); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; margin:10px 0 6px;}
+  .calc-result .sub{font-size:13px; color:var(--muted); line-height:1.55;}
+  .discount-flag{margin-top:14px; padding:9px 14px; border-radius:12px; background:rgba(163,230,53,.13); color:var(--lime); font-size:13.5px; font-weight:700;}
+  .calc-cta-row{display:grid; gap:10px; margin-top:20px;}
+
+  /* ---------- Included ---------- */
+  .incl{display:grid; grid-template-columns:1fr 1fr; gap:22px;}
+  .incl-card{background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius); padding:32px;}
+  .incl-card h3{font-size:20px; margin-bottom:16px;}
+  .incl-card li{display:flex; gap:12px; align-items:flex-start; padding:11px 0; border-bottom:1px dashed rgba(255,255,255,.08); font-size:15px; line-height:1.55;}
+  .incl-card li:last-child{border-bottom:none;}
+  .check{color:var(--lime); font-weight:900; flex-shrink:0;}
+  .cross{color:#ff7a90; font-weight:900; flex-shrink:0;}
+
+  /* ---------- Branding ---------- */
+  .brandbox{display:grid; grid-template-columns:1fr 1fr; border-radius:30px; overflow:hidden; border:1px solid var(--card-border);}
+  .brandbox .txt{padding:44px; background:linear-gradient(160deg,rgba(139,92,246,.16),rgba(236,72,153,.1));}
+  .brandbox .txt h3{font-size:clamp(22px,2.5vw,30px); margin-bottom:16px;}
+  .brandbox .txt p{color:var(--muted); font-size:15.5px; line-height:1.7; margin-bottom:22px;}
+  .brandbox .vis{position:relative; min-height:320px; background:#160a24;}
+  .brandbox .vis img{width:100%; height:100%; object-fit:cover; position:absolute; inset:0;}
+  .colors-wrap{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px;}
+  .color-chip{display:flex; align-items:center; gap:9px; padding:9px 16px; border-radius:100px; background:var(--card); border:1px solid var(--card-border); font-size:13.5px; font-weight:600;}
+  .color-dot{width:14px;height:14px;border-radius:50%; box-shadow:0 0 0 2px rgba(255,255,255,.15);}
+
+  /* ---------- FAQ ---------- */
+  .faq{max-width:880px;}
+  .faq-item{background:var(--card); border:1px solid var(--card-border); border-radius:16px; margin-bottom:12px; overflow:hidden; transition:.3s;}
+  .faq-q{padding:22px 26px; font-weight:700; font-size:16px; display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; width:100%; background:none; color:inherit; text-align:left;}
+  .faq-item.open{border-color:rgba(236,72,153,.45);}
+  .plus{font-size:24px; color:var(--pink); transition:transform .3s; flex-shrink:0; line-height:1;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .35s ease;}
+  .faq-a p{padding:0 26px 22px; color:var(--muted); font-size:15px; line-height:1.7;}
+
+  /* ---------- Final CTA ---------- */
+  .final-cta{background:var(--grad-1); border-radius:32px; padding:60px 44px; text-align:center; box-shadow:0 30px 80px rgba(236,72,153,.3);}
+  .final-cta h2{color:#160a24; font-size:clamp(25px,3.4vw,40px); margin-bottom:16px; max-width:20ch; margin-inline:auto;}
+  .final-cta p{color:rgba(22,10,36,.82); font-size:17px; max-width:56ch; margin:0 auto 30px; line-height:1.6; font-weight:600;}
+  .final-cta .btn-dark{background:#160a24; color:#fff;}
+  .final-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--bg2); border-top:1px solid var(--card-border); padding:60px 0 28px; position:relative; z-index:5;}
+  .footer-grid{display:grid; grid-template-columns:1.6fr 1fr 1.2fr; gap:36px; margin-bottom:36px;}
+  footer h5{font-size:14px; margin-bottom:16px; text-transform:uppercase; letter-spacing:1.1px; color:#fff;}
+  footer ul li{margin-bottom:11px; font-size:14.5px; color:var(--muted);}
+  footer ul li a:hover{color:var(--pink);}
+  .footer-bottom{border-top:1px solid var(--card-border); padding-top:22px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-size:13px; color:var(--muted);}
+
+  /* ---------- Floaters & mobile bar ---------- */
+  .floaters{position:fixed; right:20px; bottom:24px; z-index:90; display:flex; flex-direction:column; gap:11px;}
+  .floaters a{width:54px;height:54px;border-radius:50%; display:grid; place-items:center; font-size:23px; box-shadow:0 8px 26px rgba(0,0,0,.45); transition:transform .2s; color:#fff;}
+  .floaters a:hover{transform:scale(1.1);}
+  .fl-tg{background:#29A9EB;}
+  .fl-call{background:var(--grad-1); color:#160a24 !important;}
+  .mobile-bar{display:none; position:fixed; bottom:0; left:0; right:0; z-index:95; background:rgba(11,7,20,.94); backdrop-filter:blur(16px); border-top:1px solid var(--card-border); padding:11px 14px; gap:9px;}
+  .mobile-bar .btn{flex:1; padding:13px 8px; font-size:14px;}
+
+  /* ---------- Modal ---------- */
+  .modal-overlay{position:fixed; inset:0; z-index:200; background:rgba(5,2,10,.8); backdrop-filter:blur(7px); display:none; align-items:center; justify-content:center; padding:20px;}
+  .modal-overlay.active{display:flex;}
+  .modal-box{background:linear-gradient(160deg,#1c1030,#140b24); border:1px solid var(--card-border); border-radius:26px; padding:38px; max-width:460px; width:100%; position:relative; animation:pop .3s ease; max-height:92vh; overflow-y:auto;}
+  @keyframes pop{from{transform:scale(.92) translateY(16px); opacity:0;}to{transform:scale(1) translateY(0); opacity:1;}}
+  .modal-close{position:absolute; top:16px; right:18px; background:none; color:var(--muted); font-size:24px; line-height:1;}
+  .modal-box h3{font-size:23px; margin-bottom:9px;}
+  .modal-box .sub{color:var(--muted); font-size:14.5px; margin-bottom:24px; line-height:1.55;}
+  .modal-box input,.modal-box select,.modal-box textarea{width:100%; padding:14px 17px; border-radius:13px; background:rgba(255,255,255,.06); border:1px solid var(--card-border); color:#fff; font-size:15px; margin-bottom:12px;}
+  .modal-box input::placeholder,.modal-box textarea::placeholder{color:#8b7fa5;}
+  .modal-box input:focus,.modal-box select:focus,.modal-box textarea:focus{outline:none; border-color:var(--pink);}
+  .modal-box select option{background:#1c1030;}
+  .policy{font-size:12px; color:var(--muted); margin-top:12px; line-height:1.5; text-align:center;}
+  .policy a{color:var(--pink);}
+  .or-line{display:flex; align-items:center; gap:12px; margin:18px 0; color:var(--muted); font-size:12.5px; text-transform:uppercase; letter-spacing:1px;}
+  .or-line::before,.or-line::after{content:''; height:1px; flex:1; background:var(--card-border);}
+  .msg-row{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+  .success-box{text-align:center; padding:22px 0;}
+  .success-box .ico{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:var(--grad-1);color:#160a24;font-size:32px;font-weight:900;display:grid;place-items:center;}
+
+  /* ---------- Toast ---------- */
+  .toast{position:fixed; left:50%; bottom:32px; transform:translate(-50%,26px); z-index:300; background:#160a24; border:1px solid var(--card-border); color:#fff; padding:14px 22px; border-radius:100px; font-size:14px; font-weight:600; box-shadow:0 12px 40px rgba(0,0,0,.5); opacity:0; pointer-events:none; transition:opacity .3s ease, transform .3s ease; max-width:90vw; text-align:center;}
+  .toast.show{opacity:1; transform:translate(-50%,0);}
+  @media(max-width:860px){.toast{bottom:88px;}}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.visible{opacity:1; transform:translateY(0);}
+
+  /* ---------- Responsive ---------- */
+  /* Шапка сворачивается раньше остального макета: пункты меню, телефон
+     и кнопка перестают помещаться в строку задолго до планшетной ширины.
+     Сначала уходит телефон (он продублирован в футере и в плавающей кнопке),
+     затем меню прячется в бургер, последней — кнопка. */
+  @media(max-width:1240px){
+    .phone-link{display:none;}
+  }
+  @media(max-width:1080px){
+    nav{display:none; position:absolute; top:100%; left:0; right:0; background:rgba(11,7,20,.98); flex-direction:column; padding:22px 24px; gap:16px; border-bottom:1px solid var(--card-border); backdrop-filter:blur(16px);}
+    nav.open{display:flex;}
+    nav.open .nav-extra{display:block;}
+    .menu-toggle{display:block;}
+  }
+  @media(max-width:980px){
+    .hero-grid{grid-template-columns:1fr; gap:40px;}
+    .hero .lead{max-width:none;}
+    .trust-row{max-width:none; grid-template-columns:repeat(4,1fr);}
+    .car{--car-h:clamp(380px,54vh,520px); --car-w:clamp(214px,30.4vh,293px); --car-half:clamp(107px,15.2vh,146px);}
+    .calc-wrap,.incl,.brandbox{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:860px){
+    .header-actions .btn{display:none;}   /* CTA переезжает в нижнюю панель */
+    .trust-row{grid-template-columns:repeat(2,1fr);}
+    .car-nav{display:none;}
+    .floaters{bottom:86px; right:14px;}
+    .floaters a{width:48px;height:48px;font-size:20px;}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:70px;}
+    section{padding:62px 0;}
+    .final-cta{padding:44px 24px;}
+    .calc-wrap{padding:24px;}
+    .brandbox .txt{padding:30px;}
+    .incl-card{padding:26px;}
+  }
+  @media(max-width:520px){
+    .hero-ctas .btn{width:100%;}
+    .msg-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .car{--car-h:clamp(340px,48vh,440px); --car-w:clamp(191px,27vh,248px); --car-half:clamp(96px,13.5vh,124px);}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;}
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1; transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Знак МОСПУФ: мягкая форма, просевшая под весом, с монограммой М внутри. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="puff-mark" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="puffGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8b5cf6"/>
+        <stop offset=".55" stop-color="#ec4899"/>
+        <stop offset="1" stop-color="#f7b733"/>
+      </linearGradient>
+    </defs>
+    <path d="M32 4 C44 4,54 12,55 24 C56 32,61 38,60 45 C59 54,47 60,32 60 C17 60,5 54,4 45 C3 38,8 32,9 24 C10 12,20 4,32 4Z" fill="url(#puffGrad)"/>
+    <text x="32" y="45.5" font-family="Unbounded, Manrope, sans-serif" font-weight="900" font-size="32" fill="#160a24" text-anchor="middle">М</text>
+  </symbol>
+</svg>
+
+<div class="bg-blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo"><span class="logo-mark"><svg viewBox="0 0 64 64"><use href="#puff-mark"/></svg></span><span class="logo-txt">МОСПУФ<span class="logo-sub">комфорт по расписанию</span></span></a>
+    <nav id="nav">
+      <a href="#formats">Форматы</a>
+      <a href="#calc">Расчёт</a>
+      <a href="#how">Как работаем</a>
+      <a href="#included" class="nav-extra">Что входит</a>
+      <a href="#brand">Брендирование</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+74951234567" data-track="phone_header">+7 (495) 123-45-67</a>
+      <button class="btn btn-primary btn-sm" onclick="openModal('Заявка из шапки')">Рассчитать аренду</button>
+      <button class="menu-toggle" onclick="toggleNav()" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow"><span class="pulse"></span> Москва и область · доставка ежедневно</div>
+      <h1>Зона отдыха на мероприятии — <span class="grad">без склада и стирки</span></h1>
+      <p class="lead">Арендуем кресла-мешки для форумов, фестивалей и корпоративов. От 1 до 500 штук, от 490 ₽ в сутки. Привозим к нужному часу, расставляем по схеме и забираем после события — доставка и монтаж уже в цене.</p>
+      <div class="hero-ctas">
+        <a href="#calc" class="btn btn-primary btn-lg" data-track="hero_calc">Рассчитать стоимость</a>
+        <a href="#" class="btn btn-tg btn-lg js-tg" data-track="hero_tg">✈️ Написать в Telegram</a>
+      </div>
+      <div class="cta-note">Смету с доставкой пришлём в течение 15 минут в рабочее время</div>
+      <div class="trust-row">
+        <div class="trust-item"><div class="num">от 490 ₽</div><div class="lbl">сутки за кресло</div></div>
+        <div class="trust-item"><div class="num">1–500</div><div class="lbl">кресел в одну заявку</div></div>
+        <div class="trust-item"><div class="num">за 1 день</div><div class="lbl">от заявки до площадки</div></div>
+        <div class="trust-item"><div class="num">в цене</div><div class="lbl">доставка, монтаж, вывоз</div></div>
+      </div>
+    </div>
+
+    <!-- Карусель чехлов -->
+    <div class="car" id="car">
+      <button class="car-nav prev" onclick="carGo(-1)" aria-label="Предыдущее фото">‹</button>
+      <div class="car-viewport" id="carViewport" tabindex="0" aria-label="Фотографии чехлов">
+        <div class="car-track" id="carTrack"></div>
+      </div>
+      <button class="car-nav next" onclick="carGo(1)" aria-label="Следующее фото">›</button>
+      <div class="car-dots" id="carDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATS ================= -->
+<section id="formats">
+  <div class="container">
+    <div class="section-tag reveal">Форматы</div>
+    <h2 class="section-title reveal">Под какие события берут кресла-мешки</h2>
+    <p class="section-sub reveal">Любое количество и любой срок — от одного вечера до сезона на летней площадке.</p>
+    <div class="cards">
+      <div class="card reveal"><h4>Форумы и конференции</h4><p>Зона отдыха между секциями. Гости остаются на площадке, а не расходятся по кофейням.</p><div class="meta">50–200 кресел</div></div>
+      <div class="card reveal"><h4>Корпоративы</h4><p>Лаунж рядом со сценой или баром. Чехлы подберём под фирменные цвета.</p><div class="meta">30–120 кресел</div></div>
+      <div class="card reveal"><h4>Фестивали и open-air</h4><p>Крупные партии на несколько дней. Уличные ткани, подменные чехлы держим на площадке.</p><div class="meta">100–500 кресел</div></div>
+      <div class="card reveal"><h4>Кинопоказы под открытым небом</h4><p>Мешки вместо стульев — гостям удобно сидеть два часа подряд.</p><div class="meta">40–250 кресел</div></div>
+      <div class="card reveal"><h4>Фотозоны и съёмки</h4><p>Яркие принты в кадре, доставка к точному времени смены.</p><div class="meta">от 1 кресла</div></div>
+      <div class="card reveal"><h4>Офисы, веранды, коворкинги</h4><p>Долгая и сезонная аренда с обслуживанием и заменой чехлов по ходу сезона.</p><div class="meta">от 30 дней</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CALCULATOR ================= -->
+<section id="calc">
+  <div class="container">
+    <div class="section-tag reveal">Калькулятор</div>
+    <h2 class="section-title reveal">Сколько это стоит</h2>
+    <p class="section-sub reveal">Двигайте ползунки — цена пересчитается сразу. Это ориентир: точную смету с логистикой пришлём в ответ на заявку.</p>
+
+    <div class="calc-wrap reveal">
+      <div>
+        <div class="calc-field">
+          <label>Количество кресел <b id="qtyVal">50 шт.</b></label>
+          <input type="range" id="qty" min="1" max="500" value="50" step="1" oninput="calc()" aria-label="Количество кресел">
+        </div>
+        <div class="calc-field">
+          <label>Срок аренды <b id="daysVal">3 дня</b></label>
+          <input type="range" id="days" min="1" max="30" value="3" step="1" oninput="calc()" aria-label="Срок аренды">
+        </div>
+        <label class="calc-checkbox"><input type="checkbox" id="delivery" checked onchange="calc()"> Доставка, расстановка и вывоз по Москве в пределах МКАД</label>
+        <label class="calc-checkbox"><input type="checkbox" id="branding" onchange="calc()"> Брендирование чехлов под логотип — считаем отдельно</label>
+        <label class="calc-checkbox"><input type="checkbox" id="tents" onchange="calc()"> Нужны ещё тенты или подушки</label>
+      </div>
+      <div class="calc-result">
+        <div class="label">Ориентировочная стоимость</div>
+        <div class="price" id="totalPrice">73 500 ₽</div>
+        <div class="sub" id="priceBreakdown">490 ₽ × 50 кресел × 3 дня</div>
+        <div id="discountFlag" class="discount-flag" style="display:none;"></div>
+        <div id="brandingFlag" class="discount-flag" style="display:none; background:rgba(236,72,153,.15); color:#ff9fc7;">Брендирование посчитаем по вашему эскизу</div>
+        <div class="calc-cta-row">
+          <button class="btn btn-primary btn-block" onclick="openModal('Заявка из калькулятора', true)" data-track="calc_form">Получить точную смету</button>
+          <a href="#" class="btn btn-tg btn-block js-tg" data-track="calc_tg">✈️ Отправить расчёт в Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW ================= -->
+<section id="how">
+  <div class="container">
+    <div class="section-tag reveal">Как работаем</div>
+    <h2 class="section-title reveal">Как проходит аренда</h2>
+    <p class="section-sub reveal">Логистика, грузчики и уборка — на нашей стороне.</p>
+    <div class="cards">
+      <div class="card reveal"><div class="n">01</div><h4>Заявка и смета</h4><p>Присылаете количество, даты и адрес площадки. В ответ — расчёт с доставкой, обычно в течение 15 минут.</p></div>
+      <div class="card reveal"><div class="n">02</div><h4>Бронь и подготовка</h4><p>Фиксируем даты, подбираем принты под концепцию. Если нужны брендированные чехлы — запускаем пошив.</p></div>
+      <div class="card reveal"><div class="n">03</div><h4>Доставка и расстановка</h4><p>Привозим к назначенному часу и расставляем по схеме зоны. Монтаж входит в стоимость.</p></div>
+      <div class="card reveal"><div class="n">04</div><h4>Вывоз после события</h4><p>Забираем в согласованное окно, чехлы уезжают в стирку. Убирать за нами не нужно.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INCLUDED ================= -->
+<section id="included">
+  <div class="container">
+    <div class="section-tag reveal">Условия</div>
+    <h2 class="section-title reveal">Что входит в цену, а что считаем отдельно</h2>
+    <p class="section-sub reveal">Купленные кресла работают несколько дней в году, а хранить, стирать и чинить их приходится постоянно. Аренда снимает всё, что начинается после мероприятия.</p>
+    <div class="incl">
+      <div class="incl-card reveal">
+        <h3>Входит в цену</h3>
+        <ul>
+          <li><span class="check">✓</span> Доставка по Москве в пределах МКАД</li>
+          <li><span class="check">✓</span> Расстановка кресел по схеме зоны</li>
+          <li><span class="check">✓</span> Вывоз после мероприятия</li>
+          <li><span class="check">✓</span> Чистые постиранные чехлы перед каждой арендой</li>
+          <li><span class="check">✓</span> Подбор принтов и цветов под концепцию</li>
+          <li><span class="check">✓</span> Замена кресла прямо на площадке, если повредили</li>
+        </ul>
+      </div>
+      <div class="incl-card reveal">
+        <h3>Считаем отдельно</h3>
+        <ul>
+          <li><span class="cross">•</span> Выезд за МКАД — по километражу</li>
+          <li><span class="cross">•</span> Брендирование чехлов под логотип — по эскизу</li>
+          <li><span class="cross">•</span> Аренда тентов, подушек и матов</li>
+          <li><span class="cross">•</span> Ночной монтаж и доставка день в день</li>
+          <li><span class="cross">•</span> Дежурный на площадке во время события</li>
+          <li><span class="cross">•</span> Химчистка при сильных загрязнениях</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BRANDING ================= -->
+<section id="brand">
+  <div class="container">
+    <div class="section-tag reveal">Брендирование</div>
+    <h2 class="section-title reveal">Принты и логотип на чехлах</h2>
+    <p class="section-sub reveal">Зона отдыха работает как рекламный носитель: она попадает в кадр к каждому, кто в ней сидел.</p>
+    <div class="brandbox reveal">
+      <div class="txt">
+        <h3>Чехлы под вашу концепцию</h3>
+        <p>Шьём по макету: фотопечать, сублимация или вышивка. Пришлите эскиз — покажем, как будет выглядеть, и посчитаем под тираж.</p>
+        <p style="font-size:14.5px;">Готовые чехлы храним у себя и ставим на ваши следующие мероприятия. Второй раз за пошив платить не нужно.</p>
+        <div class="hero-ctas" style="margin-bottom:0;">
+          <button class="btn btn-primary" onclick="openModal('Брендирование чехлов')" data-track="brand_form">Посчитать брендирование</button>
+          <a href="#" class="btn btn-tg js-tg" data-track="brand_tg">✈️ Прислать макет</a>
+        </div>
+      </div>
+      <div class="vis">
+        <img src="pufs/web/puff-4-1080.webp" srcset="pufs/web/puff-4-640.webp 640w, pufs/web/puff-4-1080.webp 1080w" sizes="(max-width:980px) 100vw, 50vw" width="1080" height="1920" loading="lazy" decoding="async" alt="Кресло-мешок с ярким геометрическим принтом на траве в парке">
+      </div>
+    </div>
+
+    <div class="colors-wrap reveal">
+      <div class="color-chip"><span class="color-dot" style="background:#ffffff;"></span>Белый</div>
+      <div class="color-chip"><span class="color-dot" style="background:#e8d3ad;"></span>Бежевый</div>
+      <div class="color-chip"><span class="color-dot" style="background:#7c3aed;"></span>Фиолетовый</div>
+      <div class="color-chip"><span class="color-dot" style="background:#ec4899;"></span>Розовый</div>
+      <div class="color-chip"><span class="color-dot" style="background:#84cc16;"></span>Салатовый</div>
+      <div class="color-chip"><span class="color-dot" style="background:#38bdf8;"></span>Голубой</div>
+      <div class="color-chip"><span class="color-dot" style="background:#ef4444;"></span>Красный</div>
+      <div class="color-chip"><span class="color-dot" style="background:#111827;"></span>Чёрный</div>
+      <div class="color-chip"><span class="color-dot" style="background:#16a34a;"></span>Зелёный</div>
+      <div class="color-chip"><span class="color-dot" style="background:#2563eb;"></span>Синий</div>
+      <div class="color-chip"><span class="color-dot" style="background:#f97316;"></span>Оранжевый</div>
+      <div class="color-chip" style="background:var(--grad-1); color:#160a24;"><span class="color-dot" style="background:#160a24;"></span>Больше 50 расцветок и свой принт</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="section-tag reveal">Вопрос-ответ</div>
+    <h2 class="section-title reveal">Частые вопросы</h2>
+    <div class="faq reveal">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">За сколько дней нужно бронировать? <span class="plus">+</span></button><div class="faq-a"><p>Обычно хватает 2–3 дней. В сезон — с мая по сентябрь и в декабре — партии от 200 кресел лучше бронировать недели за две. Доставка день в день возможна, если инвентарь свободен.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Какой минимальный заказ? <span class="plus">+</span></button><div class="faq-a"><p>Минимального порога нет, можно взять одно кресло на съёмку. Но на маленьких заказах доставка заметна в смете, поэтому выгоднее брать от 10 штук.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Что если кресло испортят на мероприятии? <span class="plus">+</span></button><div class="faq-a"><p>Обычные загрязнения — наша забота, чехлы всё равно едут в стирку. Порезы и невыводимые пятна обсуждаем по факту, условия компенсации прописываем в договоре заранее.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Работаете с юрлицами по договору и безналу? <span class="plus">+</span></button><div class="faq-a"><p>Да, по договору с закрывающими документами и оплатой по счёту. Агентствам с повторными заказами даём постоплату по итогам мероприятия.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Выезжаете за МКАД и в область? <span class="plus">+</span></button><div class="faq-a"><p>Да, по всей области. Выезд за МКАД считаем по километражу и показываем отдельной строкой в смете.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">А выгоднее купить или арендовать? <span class="plus">+</span></button><div class="faq-a"><p>Под события — почти всегда аренда: к цене покупки добавляются склад, стирка, ремонт и логистика, а работает инвентарь несколько дней в году. Покупка окупается там, где кресла стоят каждый день: офис, коворкинг, веранда. Опишите свой случай — посчитаем оба варианта, даже если выгоднее окажется купить.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Насколько это безопасно и гигиенично? <span class="plus">+</span></button><div class="faq-a"><p>Наполнитель — гранулы EPS, без запаха и гипоаллергенные. Внешний чехол снимается и стирается после каждой аренды, внутренний защищает наполнитель. На детские мероприятия ставим кресла с усиленными молниями и скрытым замком.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section>
+  <div class="container">
+    <div class="final-cta reveal">
+      <h2>Пришлём смету за 15 минут</h2>
+      <p>Напишите количество, даты и адрес площадки. В ответ — расчёт с доставкой и варианты принтов. Звонить без спроса не будем.</p>
+      <div class="final-row">
+        <button class="btn btn-dark btn-lg" onclick="openModal('Финальный блок')" data-track="final_form">Оставить заявку</button>
+        <a href="#" class="btn btn-ghost btn-lg js-tg" style="background:rgba(22,10,36,.15); border-color:rgba(22,10,36,.3); color:#160a24;" data-track="final_tg">✈️ Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contacts">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px;"><span class="logo-mark"><svg viewBox="0 0 64 64"><use href="#puff-mark"/></svg></span><span class="logo-txt">МОСПУФ<span class="logo-sub">комфорт по расписанию</span></span></div>
+        <p style="color:var(--muted); font-size:14px; line-height:1.65; max-width:300px;">Аренда кресел-мешков, пуфов, подушек и тентов для мероприятий в Москве и области. Доставка, расстановка и вывоз включены в цену.</p>
+      </div>
+      <div>
+        <h5>Разделы</h5>
+        <ul>
+          <li><a href="#formats">Форматы мероприятий</a></li>
+          <li><a href="#calc">Калькулятор аренды</a></li>
+          <li><a href="#how">Как работаем</a></li>
+          <li><a href="#included">Что входит в цену</a></li>
+          <li><a href="#brand">Брендирование</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Контакты</h5>
+        <ul>
+          <li><a href="tel:+74951234567" data-track="phone_footer">+7 (495) 123-45-67</a></li>
+          <li><a href="mailto:hi@mospuf.ru">hi@mospuf.ru</a></li>
+          <li>Ежедневно 09:00 – 21:00</li>
+          <li>Москва и Московская область</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 МОСПУФ · <a href="#" onclick="alert('Разместите здесь политику обработки персональных данных');return false;">Политика конфиденциальности</a></div>
+      <a href="#" class="js-tg" data-track="footer_tg">✈️ Telegram</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATERS / MOBILE BAR ================= -->
+<div class="floaters">
+  <a class="fl-call" href="tel:+74951234567" title="Позвонить" data-track="float_call">📞</a>
+  <a class="fl-tg js-tg" href="#" title="Telegram" data-track="float_tg">✈️</a>
+</div>
+
+<div class="mobile-bar">
+  <a class="btn btn-tg js-tg" href="#" data-track="mbar_tg">✈️ Telegram</a>
+  <button class="btn btn-primary" onclick="openModal('Мобильная панель')" data-track="mbar_form">Рассчитать</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= MODAL ================= -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()" aria-label="Закрыть">✕</button>
+    <div id="formWrap">
+      <h3 id="modalTitle">Рассчитать аренду</h3>
+      <p class="sub">Оставьте контакты — пришлём смету с доставкой. В рабочее время обычно отвечаем за 15 минут.</p>
+      <form id="leadForm" onsubmit="return submitForm(event)">
+        <input type="text" name="name" placeholder="Ваше имя *" required>
+        <input type="tel" name="phone" placeholder="Телефон *" required>
+        <select name="event">
+          <option value="">Тип мероприятия</option>
+          <option>Форум / конференция</option>
+          <option>Корпоратив</option>
+          <option>Фестиваль / open-air</option>
+          <option>Кинопоказ</option>
+          <option>Фотозона / съёмка</option>
+          <option>Офис / коворкинг</option>
+          <option>Детский праздник</option>
+          <option>Другое</option>
+        </select>
+        <textarea name="comment" id="leadComment" rows="3" placeholder="Количество кресел, даты и адрес площадки"></textarea>
+        <button type="submit" class="btn btn-primary btn-block">Получить смету</button>
+        <div class="policy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки персональных данных</a></div>
+      </form>
+      <div class="or-line">или напишите сразу</div>
+      <div class="msg-row">
+        <a href="#" class="btn btn-tg js-tg" data-track="modal_tg">✈️ Telegram</a>
+        <a href="tel:+74951234567" class="btn btn-ghost" data-track="modal_call">📞 Позвонить</a>
+      </div>
+    </div>
+    <div id="successWrap" style="display:none;">
+      <div class="success-box">
+        <div class="ico">✓</div>
+        <h3>Заявка принята</h3>
+        <p class="sub" style="margin-top:10px;">Ответим в течение 15 минут в рабочее время. Если сроки горят — напишите в Telegram, там быстрее.</p>
+        <div class="msg-row">
+          <a href="#" class="btn btn-tg js-tg" data-track="success_tg">✈️ Написать в Telegram</a>
+          <a href="tel:+74951234567" class="btn btn-ghost" data-track="success_call">📞 Позвонить</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   МОСПУФ — настройки лендинга.
+   Меняйте только этот блок: телефон, мессенджер, цены, фото, приём заявок.
+
+   ВНИМАНИЕ: контакты ниже — заглушки нового бренда, а не рабочие.
+   Пока они не заменены, заявкам идти некуда: телефон вымышленный,
+   Telegram-аккаунт не существует, приём форм не подключён.
+   ===================================================================== */
+var CONFIG = {
+  phone:      '+74951234567',            // ЗАГЛУШКА — поставьте московский номер
+  telegram:   'mospuf_msk',              // ЗАГЛУШКА — username в Telegram без @
+  basePrice:  490,                       // ₽ за одно кресло в сутки
+  discounts:  [                          // скидки за срок аренды
+    { days: 14, rate: 0.30, label: 'от 14 дней' },
+    { days: 7,  rate: 0.20, label: 'от 7 дней'  },
+    { days: 3,  rate: 0.10, label: 'от 3 дней'  }
+  ],
+  volumeDiscounts: [                     // скидки за объём
+    { qty: 200, rate: 0.15, label: 'от 200 кресел' },
+    { qty: 100, rate: 0.10, label: 'от 100 кресел' },
+    { qty: 50,  rate: 0.05, label: 'от 50 кресел'  }
+  ],
+  formEndpoint: '',                      // URL приёма заявок (Formspree/CRM). Пусто = только показ успеха
+
+  /* Карусель в первом экране. Файлы лежат в pufs/web/ (webp, 9:16).
+     Чтобы добавить фото — положите puff-N-640.webp и puff-N-1080.webp и допишите строку. */
+  slides: [
+    { n: 1, alt: 'Кресло-мешок с принтом зебра на крыше с видом на город',        cap: 'Зебра · руфтопы и вечерние площадки' },
+    { n: 2, alt: 'Леопардовое кресло-мешок на песчаном пляже',                    cap: 'Леопард · пляж и open-air' },
+    { n: 3, alt: 'Кресло-мешок в красную клетку у горящего камина',               cap: 'Клетка · зимние веранды и лофты' },
+    { n: 4, alt: 'Яркое кресло-мешок с ромбами на траве в парке',                 cap: 'Арлекин · парки и фестивали' },
+    { n: 5, alt: 'Кресло-мешок с принтом терраццо в клубном свете',               cap: 'Терраццо · клубы и вечеринки' },
+    { n: 6, alt: 'Голубое кресло-мешок с фламинго среди тропических растений',    cap: 'Фламинго · тропические фотозоны' },
+    { n: 7, alt: 'Кресло-мешок с принтом морской волны на палубе яхты',           cap: 'Волна · яхты и набережные' }
+  ]
+};
+
+/* ---------- UTM ---------- */
+var UTM = (function(){
+  var p = new URLSearchParams(location.search), o = {};
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','yclid','gclid'].forEach(function(k){
+    var v = p.get(k); if(v) o[k] = v;
+  });
+  try{
+    if(Object.keys(o).length) sessionStorage.setItem('mospuf_utm', JSON.stringify(o));
+    else { var s = sessionStorage.getItem('mospuf_utm'); if(s) o = JSON.parse(s); }
+  }catch(e){}
+  return o;
+})();
+
+/* ---------- Аналитика ---------- */
+function track(name, params){
+  params = Object.assign({}, params || {}, UTM);
+  try{ window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({event:name}, params)); }catch(e){}
+  try{ if(typeof ym === 'function' && window.YM_ID) ym(window.YM_ID, 'reachGoal', name, params); }catch(e){}
+  try{ if(typeof gtag === 'function') gtag('event', name, params); }catch(e){}
+  if(location.hostname === 'localhost' || location.protocol === 'file:') console.log('[track]', name, params);
+}
+
+/* =====================================================================
+   Карусель первого экрана — бесконечная лента.
+
+   Лента отрисована тремя копиями списка подряд, старт — в середине.
+   Поэтому слева и справа от кадра всегда есть фото, а когда прокрутка
+   уходит из среднего блока, мы молча сдвигаем scrollLeft ровно на длину
+   блока: картинка на экране та же, но запас снова появляется с обеих сторон.
+
+   Свайп и колесо трекпада работают нативно через CSS scroll-snap,
+   JS отвечает только за стрелки, точки, автопрокрутку и этот сдвиг.
+   ===================================================================== */
+var carViewport = document.getElementById('carViewport');
+var carTrack    = document.getElementById('carTrack');
+var carDots     = document.getElementById('carDots');
+var carReduced  = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var carN        = CONFIG.slides.length;   // сколько уникальных фото
+var carIndex    = carN;                   // позиция в утроенной ленте
+var carTimer = null, carResume = null, carHover = false;
+
+for(var carBlock = 0; carBlock < 3; carBlock++){
+  CONFIG.slides.forEach(function(s, i){
+    var pos   = carBlock * carN + i;
+    var near  = Math.abs(pos - carN) <= 1;          // стартовый кадр и два соседних
+    var clone = carBlock !== 1;
+    var fig = document.createElement('figure');
+    fig.className = 'car-slide';
+    if(clone) fig.setAttribute('aria-hidden', 'true');
+    fig.innerHTML =
+      '<img src="pufs/web/puff-' + s.n + '-1080.webp"' +
+      ' srcset="pufs/web/puff-' + s.n + '-640.webp 640w, pufs/web/puff-' + s.n + '-1080.webp 1080w"' +
+      ' sizes="(max-width:980px) 70vw, 340px" width="1080" height="1920"' +
+      ' loading="' + (near ? 'eager' : 'lazy') + '" decoding="async"' +
+      (pos === carN ? ' fetchpriority="high"' : '') +
+      ' alt="' + (clone ? '' : s.alt) + '">' +
+      '<figcaption>' + s.cap + '</figcaption>';
+    carTrack.appendChild(fig);
+  });
+}
+
+CONFIG.slides.forEach(function(s, i){
+  var dot = document.createElement('button');
+  dot.type = 'button';
+  dot.setAttribute('aria-label', 'Фото ' + (i + 1) + ': ' + s.cap);
+  dot.onclick = function(){
+    // прыгаем внутри текущего блока — так лента не отматывается через всё
+    carScrollTo(Math.floor(carIndex / carN) * carN + i, true);
+  };
+  carDots.appendChild(dot);
+});
+
+/* Страховка: если браузер не понял размеры из CSS-переменных, слайд получит
+   нулевую ширину и карусель станет невидимой. Тогда задаём размеры вручную
+   от ширины колонки — лучше слегка другой масштаб, чем пустое место. */
+function carFallbackSize(){
+  var first = carTrack.firstElementChild;
+  if(!first) return;
+  var w = first.getBoundingClientRect().width;
+  if(w >= 80) return;
+  var col = Math.max(240, carViewport.clientWidth);
+  w = Math.min(340, Math.round(col * 0.72));
+  Array.prototype.forEach.call(carTrack.children, function(s){
+    s.style.width = w + 'px';
+    s.style.height = Math.round(w * 16 / 9) + 'px';
+  });
+  carTrack.style.paddingInline = Math.max(0, Math.round(col / 2 - w / 2)) + 'px';
+  console.warn('[carousel] размеры из CSS не применились, включён запасной вариант');
+}
+window.addEventListener('load', carFallbackSize);
+
+function carSlides(){ return carTrack.children; }
+function carStep(){
+  var s = carSlides();
+  return s.length > 1 ? s[1].offsetLeft - s[0].offsetLeft : (s[0] ? s[0].offsetWidth : 0);
+}
+function carScrollTo(i, user){
+  carViewport.scrollTo({ left: i * carStep(), behavior: carReduced ? 'auto' : 'smooth' });
+  if(user){ carPause(6000); track('carousel_nav', { index: (i % carN) + 1 }); }
+}
+function carGo(dir){ carScrollTo(carIndex + dir, true); }
+
+/* Возврат в средний блок. Сдвиг ровно на длину блока, поэтому кадр
+   на экране не меняется — только восстанавливается запас по краям. */
+function carNormalize(){
+  var step = carStep();
+  if(!step) return;
+  var i = Math.round(carViewport.scrollLeft / step);
+  if(i >= carN && i < carN * 2) return;
+  var j = i < carN ? i + carN : i - carN;
+  carViewport.scrollTo({ left: j * step, behavior: 'auto' });
+  carIndex = j;   // без этого следующий шаг снова уводит ленту из среднего блока
+}
+function carSync(){
+  var step = carStep() || 1;
+  var i = Math.round(carViewport.scrollLeft / step);
+  if(i !== carIndex){
+    carIndex = i;
+    var real = ((i % carN) + carN) % carN;
+    Array.prototype.forEach.call(carDots.children, function(d, n){ d.classList.toggle('on', n === real); });
+  }
+  carNormalize();
+}
+carViewport.addEventListener('scroll', function(){
+  clearTimeout(carSync._t);
+  carSync._t = setTimeout(carSync, 120);   // ждём, пока прокрутка остановится
+}, { passive: true });
+
+function carPlay(){
+  clearTimeout(carResume); carResume = null;
+  if(carReduced || carTimer || carHover) return;
+  carTimer = setInterval(function(){
+    if(document.hidden) return;
+    carScrollTo(carIndex + 1);
+  }, 4500);
+}
+/* resumeMs — через сколько вернуть автопрокрутку. 0 = не возвращать
+   (курсор завис над каруселью, вернём по уходу мыши). */
+function carPause(resumeMs){
+  clearInterval(carTimer); carTimer = null;
+  clearTimeout(carResume); carResume = null;
+  if(resumeMs) carResume = setTimeout(carPlay, resumeMs);
+}
+var carEl = document.getElementById('car');
+carEl.addEventListener('pointerenter', function(e){
+  if(e.pointerType === 'mouse'){ carHover = true; carPause(0); }
+});
+carEl.addEventListener('pointerleave', function(){ carHover = false; carPlay(); });
+carEl.addEventListener('focusin',   function(){ carPause(0); });
+carEl.addEventListener('focusout',  function(){ carPause(3000); });
+carEl.addEventListener('pointerdown', function(){ carPause(6000); });   // свайп пальцем
+carViewport.addEventListener('wheel', function(){ carPause(6000); }, { passive: true });
+carViewport.addEventListener('keydown', function(e){
+  if(e.key === 'ArrowRight'){ e.preventDefault(); carGo(1); }
+  if(e.key === 'ArrowLeft'){  e.preventDefault(); carGo(-1); }
+});
+
+/* Стартуем с середины ленты, чтобы слева уже были фото. */
+function carStart(){
+  var step = carStep();
+  if(!step){ return setTimeout(carStart, 100); }
+  carViewport.scrollTo({ left: carN * step, behavior: 'auto' });
+  carIndex = carN;
+}
+carStart();
+window.addEventListener('load', carStart);
+window.addEventListener('resize', function(){
+  clearTimeout(carStart._t);
+  carStart._t = setTimeout(carStart, 200);   // после смены размера шаг другой — пересобираем позицию
+});
+carDots.firstChild.classList.add('on');
+carPlay();
+
+/* ---------- Мессенджеры ---------- */
+function messengerText(){
+  var q = document.getElementById('qty'), d = document.getElementById('days');
+  var base = 'Здравствуйте! Интересует аренда кресел-мешков в Москве.';
+  if(q && d) base += ' Ориентировочно ' + q.value + ' шт. на ' + d.value + ' дн.';
+  var utm = Object.keys(UTM).length ? ' [' + Object.keys(UTM).map(function(k){return k+'='+UTM[k];}).join(', ') + ']' : '';
+  return base + utm;
+}
+function refreshMessengerLinks(){
+  document.querySelectorAll('.js-tg').forEach(function(a){
+    a.href = 'https://t.me/' + CONFIG.telegram; a.target = '_blank'; a.rel = 'noopener';
+  });
+}
+
+/* Telegram не умеет подставлять текст в чат с обычным аккаунтом (только с ботом),
+   поэтому кладём заготовку с количеством, сроком и UTM в буфер обмена. */
+function toast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function(){ t.classList.remove('show'); }, 4200);
+}
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.js-tg')) return;
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(messengerText()).then(function(){
+        toast('✈️ Текст заявки скопирован — вставьте его в чат');
+      }).catch(function(){});
+    }
+  }catch(err){}
+});
+
+/* ---------- Калькулятор ----------
+   rawTotal — цена по тарифу. monotonicTotal дополнительно следит,
+   чтобы итог никогда не падал при переходе через порог скидки
+   (иначе 200 кресел выходили дешевле 199 — калькулятор выглядит сломанным). */
+function rawTotal(qty, days){
+  var dayD = CONFIG.discounts.find(function(d){ return days >= d.days; });
+  var volD = CONFIG.volumeDiscounts.find(function(d){ return qty  >= d.qty;  });
+  var rate = (dayD ? dayD.rate : 0) + (volD ? volD.rate : 0);
+  if(rate > 0.4) rate = 0.4;
+  return Math.floor(CONFIG.basePrice * qty * days * (1 - rate) / 10) * 10;
+}
+function monotonicTotal(qty, days){
+  var qs = [qty], ds = [days], t = 0;
+  CONFIG.volumeDiscounts.forEach(function(d){ if(qty  >= d.qty ) qs.push(d.qty  - 1); });
+  CONFIG.discounts.forEach(function(d){       if(days >= d.days) ds.push(d.days - 1); });
+  qs.forEach(function(q){ ds.forEach(function(dd){ t = Math.max(t, rawTotal(q, dd)); }); });
+  return t;
+}
+function calc(){
+  var qty  = +document.getElementById('qty').value;
+  var days = +document.getElementById('days').value;
+
+  document.getElementById('qtyVal').textContent  = qty + ' шт.';
+  document.getElementById('daysVal').textContent = days + ' ' + plural(days, ['день','дня','дней']);
+
+  var base  = CONFIG.basePrice * qty * days;
+  var total = monotonicTotal(qty, days);
+  var eff   = Math.round((1 - total / base) * 100);   // фактическая скидка после сглаживания порогов
+
+  document.getElementById('totalPrice').textContent = fmt(total) + ' ₽';
+  document.getElementById('priceBreakdown').textContent =
+    CONFIG.basePrice + ' ₽ × ' + qty + ' ' + plural(qty,['кресло','кресла','кресел']) +
+    ' × ' + days + ' ' + plural(days,['день','дня','дней']) +
+    (eff > 0 ? ' − ' + eff + '%' : '');
+
+  var flag = document.getElementById('discountFlag');
+  if(eff > 0){
+    flag.style.display = 'block';
+    flag.textContent = 'Скидка ' + eff + '% за объём и срок — это ' +
+      fmt(Math.round(total / qty / days)) + ' ₽ за кресло в сутки';
+  } else flag.style.display = 'none';
+
+  document.getElementById('brandingFlag').style.display =
+    document.getElementById('branding').checked ? 'block' : 'none';
+  refreshMessengerLinks();
+}
+function fmt(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+function plural(n, forms){
+  var n10 = n % 10, n100 = n % 100;
+  if(n10 === 1 && n100 !== 11) return forms[0];
+  if(n10 >= 2 && n10 <= 4 && (n100 < 10 || n100 >= 20)) return forms[1];
+  return forms[2];
+}
+
+/* ---------- Модалка ---------- */
+function openModal(source, prefill){
+  document.getElementById('modal').classList.add('active');
+  document.getElementById('formWrap').style.display = 'block';
+  document.getElementById('successWrap').style.display = 'none';
+  document.body.style.overflow = 'hidden';
+  if(prefill){
+    var qty = document.getElementById('qty').value, days = document.getElementById('days').value;
+    var c = document.getElementById('leadComment');
+    if(!c.value) c.value = qty + ' кресел на ' + days + ' ' + plural(+days,['день','дня','дней']) + ', адрес площадки: ';
+  }
+  document.getElementById('leadForm').dataset.source = source || 'default';
+  refreshMessengerLinks();
+  track('form_open', { source: source || 'default' });
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+function submitForm(e){
+  e.preventDefault();
+  var form = e.target;
+  var data = Object.assign({
+    source: form.dataset.source,
+    qty:    document.getElementById('qty').value,
+    days:   document.getElementById('days').value,
+    price:  document.getElementById('totalPrice').textContent,
+    page:   location.href
+  }, UTM);
+  new FormData(form).forEach(function(v,k){ data[k] = v; });
+
+  track('lead_submit', { source: form.dataset.source });
+
+  if(CONFIG.formEndpoint){
+    fetch(CONFIG.formEndpoint, {
+      method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)
+    }).catch(function(err){ console.warn('Не удалось отправить заявку:', err); });
+  } else {
+    console.log('[lead] endpoint не задан, данные заявки:', data);
+  }
+
+  document.getElementById('formWrap').style.display = 'none';
+  document.getElementById('successWrap').style.display = 'block';
+  form.reset();
+  refreshMessengerLinks();
+  return false;
+}
+
+/* ---------- FAQ ---------- */
+function toggleFaq(q){
+  var item = q.parentElement, ans = item.querySelector('.faq-a'), open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(function(i){
+    i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null;
+  });
+  if(!open){
+    item.classList.add('open');
+    ans.style.maxHeight = ans.scrollHeight + 'px';
+    track('faq_open', { question: q.textContent.replace('+','').trim().slice(0,60) });
+  }
+}
+
+/* ---------- Навигация ---------- */
+function toggleNav(){ document.getElementById('nav').classList.toggle('open'); }
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('nav').classList.remove('open'); });
+});
+window.addEventListener('scroll', function(){
+  document.getElementById('header').classList.toggle('shrink', window.scrollY > 60);
+}, { passive:true });
+
+/* ---------- Появление блоков при скролле ---------- */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(function(el, i){
+  el.style.transitionDelay = (i % 4) * 60 + 'ms';
+  io.observe(el);
+});
+
+/* ---------- Клики по конверсионным элементам ---------- */
+document.addEventListener('click', function(e){
+  var el = e.target.closest('[data-track]');
+  if(!el) return;
+  var id = el.dataset.track;
+  var type = /_tg$/.test(id) ? 'messenger_click' : (/phone|call/.test(id) ? 'phone_click' : 'cta_click');
+  track(type, { placement: id });
+});
+
+/* ---------- Телефоны из конфига ---------- */
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){ a.href = 'tel:' + CONFIG.phone; });
+
+calc();
+refreshMessengerLinks();
+track('page_view', { page: location.pathname });
+</script>
+</body>
+</html>
